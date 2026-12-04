@@ -1,0 +1,27 @@
+
+name: Database
+
+on:
+  push:
+    branches:
+      - master
+      - main
+    paths:
+      - 'compose.yaml'
+      - '.gitea/workflows/db.yml'
+
+  workflow_dispatch:
+
+jobs:
+  database:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate Docker Compose configuration
+        run: docker compose config --quiet
+
+      - name: Pull PostgreSQL image
+        run: docker compose pull db
