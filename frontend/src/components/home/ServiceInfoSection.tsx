@@ -1,48 +1,48 @@
 import { ClipboardList, FileCheck2, Mail, UserCheck,  Car, Hammer, Truck} from 'lucide-react'
 
+const STEPS = [
+  {
+    icon: FileCheck2,
+    title: 'Lue palveluehdot',
+    body: 'Hyväksy ehdot, joissa kerrotaan miten opetuskorjaamo toimii ja mitä työn vastaanottaminen edellyttää.',
+  },
+  {
+    icon: ClipboardList,
+    title: 'Täytä hakemus',
+    body: 'Kerro ajoneuvosta ja työstä, jonka toivot tehtävän. Valitse työtyyppi: kevyt, raskas tai korityö.',
+  },
+  {
+    icon: UserCheck,
+    title: 'Opettaja arvioi',
+    body: 'Opettaja tarkistaa, sopiiko työ opiskelijaryhmän opetussuunnitelmaan ja korjaamon resursseihin.',
+  },
+  {
+    icon: Mail,
+    title: 'Saat vastauksen',
+    body: 'Opettaja ottaa sinuun yhteyttä sähköpostitse. Vasta silloin sovitaan ajoneuvon luovutuksesta.',
+  },
+]
+const WORK_CATEGORIES =[
+  { id:"kevyt",
+    icon:Car,
+    availability: true,
+    title:"Kevyt kalusto",
+    body:"Henkilö- ja pakettiautojen huolto- ja korjaustyöt.",
+  },
+  { id:"raskas",
+    icon:Truck,
+    availability: true,
+    title:"Raskas kalusto",
+    body:"Kuorma-autojen, linja-autojen ja muun raskaan kaluston työt.",
+  },
+  { id:"kori",
+    icon:Hammer,
+    availability: true,
+    title:"Korityöt",
+    body:"Korin vauriokorjaukset ja muut korityöt.",
+  }
+]
 export function ServiceInfoSection() {
-  const STEPS = [
-    {
-      icon: FileCheck2,
-      title: 'Lue palveluehdot',
-      body: 'Hyväksy ehdot, joissa kerrotaan miten opetuskorjaamo toimii ja mitä työn vastaanottaminen edellyttää.',
-    },
-    {
-      icon: ClipboardList,
-      title: 'Täytä hakemus',
-      body: 'Kerro ajoneuvosta ja työstä, jonka toivot tehtävän. Valitse työtyyppi: kevyt, raskas tai korityö.',
-    },
-    {
-      icon: UserCheck,
-      title: 'Opettaja arvioi',
-      body: 'Opettaja tarkistaa, sopiiko työ opiskelijaryhmän opetussuunnitelmaan ja korjaamon resursseihin.',
-    },
-    {
-      icon: Mail,
-      title: 'Saat vastauksen',
-      body: 'Opettaja ottaa sinuun yhteyttä sähköpostitse. Vasta silloin sovitaan ajoneuvon luovutuksesta.',
-    },
-  ]
-  const WORK_CATEGORIES =[
-    { id:"kevyt",
-      icon:Car,
-      availability: true,
-      title:"Kevyt kalusto",
-      body:"Henkilö- ja pakettiautojen huolto- ja korjaustyöt.",
-    },
-    { id:"raskas",
-      icon:Hammer,
-      availability: true,
-      title:"Raskas kalusto",
-      body:"Kuorma-autojen, linja-autojen ja muun raskaan kaluston työt.",
-    },
-    { id:"kori",
-      icon:Truck,
-      availability: true,
-      title:"Korityöt",
-      body:"Korin vauriokorjaukset ja muut korityöt.",
-    }
-  ]
 
   return (
     <section id="tietoa" aria-labelledby="how-title" className="scroll-mt-20 bg-background">

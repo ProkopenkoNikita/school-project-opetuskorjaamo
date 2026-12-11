@@ -24,11 +24,12 @@ export function Hero() {
             hakemus, niin opettajat arvioivat, sopiiko työ opiskelijaryhmien opetukseen.
           </p>
           <div className="mt-4 mb-6 flex w-full flex-wrap gap-4 sm:w-auto">
-            <StartApplyButton className="w-full px-8 py-3.5 sm:w-auto" />
+            <StartApplyButton className="w-full px-8 py-3.5 sm:w-auto inline-flex" />
             <HashLink
               smooth
               to="/#tietoa"
-              className="flex items-center justify-center rounded-md border bg-card px-6 py-3 text-base font-semibold text-foreground transition hover:bg-muted"
+              className="inline-flex sm:w-[182px] w-full items-center justify-center rounded-md border bg-card sm:px-3 sm:py-2 md:px-6 md:py-3 px-8 py-3.5 md:text-[14px] text-base
+               font-semibold text-foreground shadow-sm transition hover:bg-muted"
             >
               Miten palvelu toimii
             </HashLink>

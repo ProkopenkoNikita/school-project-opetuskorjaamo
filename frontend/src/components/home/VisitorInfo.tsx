@@ -7,38 +7,38 @@ import {
   ParkingSquare,
 } from 'lucide-react';
 
+const items = [
+  { icon: MapPin, label: 'Osoite', value: 'Taitajankatu 4, 24240 Salo' },
+  {
+    icon: CalendarClock,
+    label: 'Aukioloajat',
+    value: 'Ma–Pe klo 8.00–15.00 (koulujen loma-aikoina suljettu)',
+  },
+  {
+    icon: ParkingSquare,
+    label: 'Pysäköinti',
+    value: (
+      <>
+        Asiakaspysäköinti keltaisilla merkityillä alueilla.{' '}
+        <a
+          href="https://sskky.fi/yksikko/taitajankatu-4/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-1 font-medium text-primary underline-offset-4 hover:underline"
+        >
+          Katso pysäköintikartta
+          <ExternalLink className="size-3.5" aria-hidden="true" />
+        </a>
+      </>
+    ),
+  },
+  {
+    icon: CreditCard,
+    label: 'Maksutavat',
+    value: 'Pankki- ja luottokortti sekä käteinen',
+  },
+];
 export function VisitorInfo() {
-  const items = [
-    { icon: MapPin, label: 'Osoite', value: 'Taitajankatu 4, 24240 Salo' },
-    {
-      icon: CalendarClock,
-      label: 'Aukioloajat',
-      value: 'Ma–Pe klo 8.00–15.00 (koulujen loma-aikoina suljettu)',
-    },
-    {
-      icon: ParkingSquare,
-      label: 'Pysäköinti',
-      value: (
-        <>
-          Asiakaspysäköinti keltaisilla merkityillä alueilla.{' '}
-          <a
-            href="https://sskky.fi/yksikko/taitajankatu-4/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1 font-medium text-primary underline-offset-4 hover:underline"
-          >
-            Katso pysäköintikartta
-            <ExternalLink className="size-3.5" aria-hidden="true" />
-          </a>
-        </>
-      ),
-    },
-    {
-      icon: CreditCard,
-      label: 'Maksutavat',
-      value: 'Pankki- ja luottokortti sekä käteinen',
-    },
-  ];
 
   return (
     <section aria-labelledby="visit-title" className="border-t bg-card">
@@ -52,7 +52,7 @@ export function VisitorInfo() {
           </p>
         </div>
 
-        <div className="mt-8 grid items-stretch gap-12 md:grid-cols-[1.15fr_1fr]">
+        <div className="mt-8 grid items-stretch gap-12 lg:grid-cols-[1.15fr_1fr]">
           <div className="relative aspect-[16/10] overflow-hidden rounded-xl border bg-muted">
             <iframe
               title="SSKKY Opetuskorjaamo sijainti"
@@ -64,7 +64,7 @@ export function VisitorInfo() {
             />
           </div>
 
-          <dl className="grid w-full max-w-lg gap-px overflow-hidden rounded-xl border bg-border sm:grid-cols-2 md:justify-self-end">
+          <dl className="grid w-full max-w-lg gap-px overflow-hidden rounded-xl border bg-border sm:grid-cols-2 lg:justify-self-end justify-self-center ">
             {items.map((item) => (
               <div
                 key={item.label}
@@ -83,7 +83,7 @@ export function VisitorInfo() {
         </div>
 
         <a
-          href="#ehdot"
+          href="/termspage"
           className="mt-6 inline-flex items-center gap-2 font-semibold text-primary underline-offset-4 hover:underline"
         >
           Lue koko palveluehdot
